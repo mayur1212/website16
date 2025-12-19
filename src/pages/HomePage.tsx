@@ -1,6 +1,7 @@
 "use client";
 
 import Header from "@/components/Header";
+import DistrictPassBanner from "@/components/DistrictPassBanner";
 
 import TopHindiMovies from "@/components/TopHindiMovies";
 import CrowdFavouriteActivities from "@/components/CrowdFavouriteActivities";
@@ -22,6 +23,8 @@ export default function HomePage() {
   return (
     <div className="min-h-screen w-full bg-white">
       <Header />
+      <DistrictPassBanner />
+
 
       <TopHindiMovies />
       <CrowdFavouriteActivities />

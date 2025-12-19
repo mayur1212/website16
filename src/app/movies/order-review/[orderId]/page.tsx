@@ -7,7 +7,7 @@ import { ChevronDown } from "lucide-react";
 
 
 import React, { useMemo, useState, useEffect } from "react";
-import Footer from "@/components/Footer";
+
 import Image from "next/image";
 import { useParams, useSearchParams } from "next/navigation";
 
@@ -345,7 +345,7 @@ const [showCheckout, setShowCheckout] = useState(false);
     {/* LEFT — LOGO */}
    <Link href="/" className="relative shrink-0">
   <Image
-    src="/movies/logored.png"
+    src="/movies/hayyalogo.png"
     alt="Logo"
     width={110}
     height={33}
@@ -773,7 +773,7 @@ const [showCheckout, setShowCheckout] = useState(false);
 
 
 
-      <Footer />
+      
     </>
   );
 }

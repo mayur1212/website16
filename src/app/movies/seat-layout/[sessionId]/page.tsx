@@ -259,7 +259,7 @@ export default function TheatrePage() {
     {/* LEFT — LOGO (CLICKABLE) */}
     <Link href="/" className="relative shrink-0">
       <Image
-        src="/movies/logored.png"
+        src="/movies/hayyalogo.png"
         alt="Logo"
         width={110}
         height={33}
@@ -421,7 +421,7 @@ export default function TheatrePage() {
                                     "cursor-not-allowed border-zinc-200 bg-zinc-100 text-zinc-400";
                                 else if (seat.status === "selected")
   stateClasses =
-    "border-[#fd3f01] bg-[#fd3f01] text-white shadow-md";
+    "border-[#634adf] bg-[#634adf] text-white shadow-md";
 
 
 
@@ -528,7 +528,7 @@ export default function TheatrePage() {
     "sm:w-auto sm:px-6 sm:py-3 sm:text-base",
     selectedSeats.length === 0
       ? "cursor-not-allowed bg-zinc-300 text-zinc-600 scale-100"
-      : "bg-[#fd3f00] text-white hover:bg-[red] hover:scale-[1.015]",
+      : "bg-[#6e52fa] text-white hover:bg-[#634adf] hover:scale-[1.015]",
   ].join(" ")}
 >
   Pay ₹{totalAmount}
